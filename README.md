@@ -1,4 +1,4 @@
-A pretty bad RC4 key.
+A pretty bad RC4 key. Produces a keystream that begins with 102 null bytes, leaving plaintext entirely unencrypted.
 
 Try it out with the Python script.
 
